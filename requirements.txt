@@ -78,7 +78,7 @@ langchain-ollama==0.3.10
 langchain-text-splitters==0.3.11
 langsmith==0.4.33
 lxml==6.0.2
-lxml_html_clean==0.4.3
+lxml_html_clean==0.4.7
 markdown-it-py==4.0.0
 MarkupSafe==2.1.5
 marshmallow==3.26.1
